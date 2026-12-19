@@ -12,9 +12,20 @@ Sou formado em Recursos Humanos e trabalhei com administração, gestão e venda
 
 ## Projetos em destaque
 
+### [Ordanoc · Coleção Terra](https://github.com/conradothalles/layout-favorito#readme)
+
+Transformei a página da Camiseta Duna em uma loja em **React**. Quem visita pode filtrar o catálogo, ampliar as fotos, salvar favoritos e montar uma sacola até o checkout simulado.
+
+[![Ver projeto no GitHub — catálogo da Ordanoc com camisetas e camisas em tons de terra](https://raw.githubusercontent.com/conradothalles/layout-favorito/main/docs/colecao.webp)](https://github.com/conradothalles/layout-favorito#readme)
+
+Na sacola, usei **Context e useReducer** para agrupar apenas peças da mesma cor e tamanho. O `localStorage` preserva a seleção entre visitas. Testei essas regras e a busca sem acentos com **Vitest e Testing Library**.
+
+[Ver código e instruções de execução ↗](https://github.com/conradothalles/layout-favorito#readme)
+
+### Outros projetos
+
 | Projeto | O que você pode explorar |
 | --- | --- |
-| [**Camiseta Duna**](https://github.com/conradothalles/layout-favorito#readme) | Página de produto em **React**. A galeria permite ampliar detalhes da peça. O estado dos componentes controla a vista selecionada, o tema e o botão de favoritos. |
 | [**Ordanoc DEV**](https://github.com/conradothalles/prompt-Sites#readme) | Gerador de páginas com **JavaScript, Node.js e Express**. Uma descrição em texto passa pela API da Groq e a interface exibe o HTML gerado ao lado da prévia. |
 | [**Colégio Cotta**](https://github.com/conradothalles/Landing_page_Cotta#readme) | Estudo de uma página bilíngue para uma escola fictícia. Usei **JavaScript** e `localStorage` para preservar as preferências de idioma e tema entre visitas. |
 
@@ -26,4 +37,4 @@ Também desenvolvi o [Portal de Acesso](https://github.com/conradothalles/Portal
 
 ![CSS 42,3%, JavaScript 31,3%, HTML 26,4%](assets/linguagens.svg)
 
-<sub>Distribuição por bytes de código nos seis projetos acima, segundo a API do GitHub em 18/12/2026.</sub>
+<sub>Antes da atualização da loja · Distribuição por bytes de código nos seis projetos acima, segundo a API do GitHub em 18/12/2026.</sub>
