@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="54" viewBox="0 0 960 54">
+<title>Distribuição de linguagens por bytes de código</title>
+<rect width="960" height="54" rx="8" fill="#172338"/>
+<path d="M8 6H406" stroke="#c4a5ff" stroke-width="8"/><path d="M408 6H706" stroke="#f7df1e" stroke-width="8"/><path d="M708 6H952" stroke="#ff8766" stroke-width="8"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="20" fill="white" text-anchor="middle"><text x="203" y="39">CSS 42,3%</text><text x="557" y="39">JavaScript 31,3%</text><text x="830" y="39">HTML 26,4%</text></g></svg>
