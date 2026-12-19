@@ -16,11 +16,11 @@ Sou formado em Recursos Humanos e trabalhei com administração, gestão e venda
 
 Transformei a página da Camiseta Duna em uma loja em **React**. Quem visita pode filtrar o catálogo, ampliar as fotos, salvar favoritos e montar uma sacola até o checkout simulado.
 
-[![Ver projeto no GitHub — catálogo da Ordanoc com camisetas e camisas em tons de terra](https://raw.githubusercontent.com/conradothalles/layout-favorito/main/docs/colecao.webp)](https://github.com/conradothalles/layout-favorito#readme)
+[![Abrir loja — catálogo da Ordanoc com camisetas e camisas em tons de terra](https://raw.githubusercontent.com/conradothalles/layout-favorito/main/docs/colecao.webp)](https://ordanoc-colecao-terra.vercel.app/)
 
 Na sacola, usei **Context e useReducer** para agrupar apenas peças da mesma cor e tamanho. O `localStorage` preserva a seleção entre visitas. Testei essas regras e a busca sem acentos com **Vitest e Testing Library**.
 
-[Ver código e instruções de execução ↗](https://github.com/conradothalles/layout-favorito#readme)
+[Visitar a loja ↗](https://ordanoc-colecao-terra.vercel.app/) · [Ver código e instruções de execução ↗](https://github.com/conradothalles/layout-favorito#readme)
 
 ### Outros projetos
 
