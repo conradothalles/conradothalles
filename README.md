@@ -1,4 +1,4 @@
-![Thalles Conrado • Desenvolvedor front-end](assets/capa.svg)
+![Thalles Conrado • Desenvolvedor front-end](assets/capa-roxa.png)
 
 Busco minha **primeira oportunidade como desenvolvedor front-end júnior**. Estudo JavaScript e React por conta própria, principalmente pela plataforma [O Primo Dev](https://aprenda.oprimo.dev/).
 
